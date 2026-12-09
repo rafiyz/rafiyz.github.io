@@ -74,6 +74,9 @@ main:focus{outline:none}
 nav details div{max-width:calc(100vw - 32px)}
 @media(max-width:560px){nav details div{position:static;margin-top:6px} .stats{overflow-wrap:anywhere}}
 @media(forced-colors:active){a:focus-visible,summary:focus-visible{outline:3px solid Highlight}}
+
+/* Keep navigation and research tags usable on narrow screens. */
+nav{min-width:0;max-width:100%}nav details{max-width:100%}nav details div{overflow-wrap:anywhere}#research .card>div{min-width:0}#research .tags{max-width:100%;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -91,7 +94,7 @@ nav details div{max-width:calc(100vw - 32px)}
 
 <!-- ===== HERO PROFILE ===== -->
 <div class="hero">
-  <img src="Rafi Pic.jpeg" alt="Dr. Rafiullah Khan" decoding="async" fetchpriority="high">
+  <img src="Rafi Pic.jpeg" alt="Dr. Rafiullah Khan" width="1004" height="1253" decoding="async" fetchpriority="high">
 
   <div>
     <p class="eyebrow">Academic · Researcher · Educator</p>
