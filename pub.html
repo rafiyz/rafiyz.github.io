@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Publications | Dr. Rafiullah Khan</title>
 
-<style>
+<meta name="description" content="Research publications and patent applications of Dr. Rafiullah Khan."><link rel="canonical" href="https://rafiyz.github.io/pub.html"><link rel="icon" href="favicon.svg" type="image/svg+xml"><style>
 :root {
-  --bg: #ffeecc;
-  --primary: #990000;
+  --bg: #f3f7f3;
+  --primary: #164734;
   --card: #ffffff;
   --text: #222;
   --muted: #666;
@@ -80,7 +80,7 @@ nav a:hover { text-decoration: underline; }
   flex-wrap: wrap;
 }
 .stat {
-  background: #fff5e6;
+  background: #e8f0e8;
   border-left: 5px solid var(--primary);
   padding: 10px 14px;
   border-radius: 8px;
@@ -194,7 +194,7 @@ footer {
   padding: 20px;
   border-top: 2px solid var(--primary);
 }
-</style>
+*{box-sizing:border-box}body{line-height:1.6;color:#20352c}.pub-item,.patent,.profile-box,.controls{box-shadow:none;border:1px solid #d7e3d9}.pub-item,.patent{border-left:4px solid #789d70}.patent{background:white;padding:16px;border-radius:10px;margin-bottom:12px}.profile-box{grid-template-columns:1fr}.profile-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}nav{display:flex;flex-wrap:wrap;gap:12px}nav a{margin:0}a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #a76d24;outline-offset:3px}.controls label{display:flex;flex-direction:column;font-size:13px}.controls button{align-self:end;padding:9px;background:#164734;color:white;border:0;border-radius:6px}.pub-item[hidden],.section-title[hidden],.pub-list[hidden]{display:none}.pub-item a{overflow-wrap:anywhere}.pub-item:hover{transform:none}.chart-row{display:grid;grid-template-columns:48px 1fr 32px;gap:10px;align-items:center;margin:5px 0}.chart-bar{background:#789d70;height:12px;border-radius:4px}@media(max-width:700px){header{position:static;flex-direction:column;align-items:flex-start;padding:16px}.container{padding:0 12px}.profile-box{padding:16px}.controls label{flex:1 1 140px}.controls input,.controls select{width:100%;min-width:0}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}</style>
 </head>
 
 <body>
@@ -219,46 +219,48 @@ footer {
     <p>ICS/IT | Academic Publications Portfolio</p>
   </div>
   <div class="profile-stats">
-    <div class="stat"><b>Total Papers:</b><br> 43+</div>
-    <div class="stat"><b>Journals:</b><br> 22</div>
+    <div class="stat"><b>Total Publications:</b><br> 46</div>
+    <div class="stat"><b>Journals:</b><br> 29</div>
     <div class="stat"><b>Conferences:</b><br> 12</div>
     <div class="stat"><b>Book Chapters:</b><br> 4</div>
     <div class="stat"><b>Books:</b><br> 1</div>
-    <div class="stat"><b>Total Impact Factor:</b><br> 53.093</div>
+    <div class="stat"><b>Sum of listed IF values:</b><br> 68.478</div><div class="stat"><b>Patent applications:</b><br>2</div>
   </div>
 </div>
 
 <!-- ===== SEARCH & FILTER ===== -->
 <div class="controls">
-  <input type="text" id="searchBox" placeholder="Search title, authors, journal...">
-  <select id="typeFilter">
+  <label>Search<input type="search" id="searchBox" placeholder="Title, authors, venue..."></label>
+  <label>Publication type<select id="typeFilter">
     <option value="">All Types</option>
     <option value="journal">Journal</option>
     <option value="conference">Conference</option>
     <option value="chapter">Book Chapter</option>
     <option value="book">Book</option>
-  </select>
-  <select id="yearFilter">
+  </select></label>
+<label>Year<select id="yearFilter">
     <option value="">All Years</option>
     <option>2026</option><option>2025</option><option>2024</option><option>2023</option>
     <option>2022</option><option>2021</option><option>2020</option>
-    <option>2019</option><option>2018</option><option>2015</option><option>2013</option>
-  </select>
-</div>
-
+    <option>2019</option><option>2018</option><option>2017</option><option>2016</option><option>2015</option><option>2013</option>
+  </select></label><label>Sort<select id="sortFilter"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="if">Impact factor</option></select></label><button id="reset" type="button">Reset</button>
+</div><p id="results" role="status"></p><details class="profile-box"><summary>Publication trends by year</summary><div id="chart"></div></details>
 <!-- ================= JOURNAL PUBLICATIONS ================= -->
 <h2 class="section-title">Journal Publications</h2>
 <ul class="pub-list">
+<li class="pub-item" data-type="journal" data-year="2026"><span class="pub-num">J29.</span> <span class="pub-title">Behind the same mask: Preserving web search privacy through group-based profile obscure logging (GbP-OSLo)</span> <span class="badge">IF 2.0</span><div class="pub-authors">M. Ullah, X. Zhang, <span class="me">Rafiullah Khan</span>, K. Saleem, A. A. Anwar, M. I. U. Haq, J. Almuhtadi</div><div class="pub-journal">IET Information Security</div><div class="pub-meta">2026 · 2026(1), 1–22</div></li>
+<li class="pub-item" data-type="journal" data-year="2026"><span class="pub-num">J28.</span> <span class="pub-title">Domain adaptation for cross-project defect prediction via transfer-contrastive learning with large language models</span> <span class="badge">IF 2.6</span><div class="pub-authors">S. Sahar, M. Younas, S. Riaz, <span class="me">Rafiullah Khan</span>, M. Ullah, K. Saleem</div><div class="pub-journal">Algorithms</div><div class="pub-meta">2026 · 19(11), Article 944</div></li>
+<li class="pub-item" data-type="journal" data-year="2026"><span class="pub-num">J27.</span> <span class="pub-title">AI-driven SMS intelligence framework for detecting fraud, disinformation, and threat patterns in Pakistan's communication networks</span> <span class="badge">IF 3.3</span><div class="pub-authors">M. Zaman, M. Ullah, <span class="me">Rafiullah Khan</span>, I. U. Khan, N. Aslam, M. I. Aldossary, M. I. U. Haq, I. Ali</div><div class="pub-journal">Applied Computational Intelligence and Soft Computing</div><div class="pub-meta">2026 · 2026(1), Article 4685873</div></li>
 
 
 
 
-  <li class="pub-item" data-year="2026">
+  <li class="pub-item" data-year="2026" data-type="journal">
 <span class="pub-num">J26.</span>
 <span class="pub-title">Distinguishing Human-Generated and AI-Generated Academic Writing: A Machine Learning Benchmark Study</span>
 <div class="pub-authors">A. Raza, M. Ullah, <span class="me">Rafiullah Khan</span>, A. A. Anwar, M. I. U. Haq, S. Riaz</div>
 <div class="pub-journal">VFAST Transactions on Software Engineering</div>
-<div class="pub-meta">2026</div>
+<div class="pub-meta">2026 · 14(1), 108–123</div>
 </li>
   
 
@@ -269,7 +271,7 @@ footer {
 <span class="badge">IF 6.8</span>
 <div class="pub-authors">K. Zaman, <span class="me">Rafiullah Khan</span>, G. Zengkang, S. U. Khan, F. Ali, T. Hussain</div>
 <div class="pub-journal">Alexandria Engineering Journal</div>
-<div class="pub-meta">2026</div>
+<div class="pub-meta">2026 · 134, 177–196</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2025">
@@ -283,11 +285,11 @@ footer {
 
 <li class="pub-item" data-type="journal" data-year="2025">
 <span class="pub-num">J23.</span>
-<span class="pub-title">Detecting malicious code variants using CNN with transfer learning</span>
+<span class="pub-title">Detecting malicious code variants using convolutional neural network (CNN) with transfer learning</span>
 <span class="badge">IF 3.8</span>
 <div class="pub-authors">N. Younas, S. Riaz, S. Ali, <span class="me">Rafiullah Khan</span>, F. Ali, D. Kwak</div>
 <div class="pub-journal">PeerJ Computer Science</div>
-<div class="pub-meta">2025</div>
+<div class="pub-meta">2025 · 11, e2727</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2024">
@@ -300,12 +302,12 @@ footer {
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2023">
-<span class="pub-num">21.</span>
+<span class="pub-num">J21.</span>
 <span class="pub-title">Robust Counting in Overcrowded Scenes Using Batch-Free Normalized Deep Convnet</span>
 <span class="badge">IF 4.397</span>
 <div class="pub-authors">S. Zahir, <span class="me">Rafiullah Khan</span>, M. Ullah et al.</div>
 <div class="pub-journal">Computer Systems Science and Engineering</div>
-<div class="pub-meta">2023</div>
+<div class="pub-meta">2023 · 46(3), 2741–2754</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2023">
@@ -313,28 +315,28 @@ footer {
 <span class="pub-title">Vision Sensor Assisted Fire Detection in IoT Environment using ConvNext</span>
 <div class="pub-authors">S. Zahir, A. W. Abbas, <span class="me">Rafiullah Khan</span>, M. Ullah</div>
 <div class="pub-journal">Journal of Artificial Intelligence and Systems</div>
-<div class="pub-meta">2023</div>
+<div class="pub-meta">2023 · 5, 23–35 · <a href="https://doi.org/10.33969/AIS.2023050102">DOI: 10.33969/AIS.2023050102</a></div>
 </li>
 
-<li class="pub-item" data-year="2022">
+<li class="pub-item" data-year="2022" data-type="journal">
 <span class="pub-num">J19.</span>
 <span class="pub-title">An effective deep learning approach for the classification of Bacteriosis in peach leave</span>
 <span class="badge">IF 6.627</span>
 <div class="pub-authors">M. Akbar, M. Ullah, B. Shah, <span class="me">Rafiullah Khan</span>, T. Hussain, F. Ali, F. Alenezi, I. Syed, K. S. Kwak</div>
 <div class="pub-journal">Frontiers in Plant Science</div>
-<div class="pub-meta">2022</div>
+<div class="pub-meta">2022 · 13</div>
 </li>
 
-<li class="pub-item" data-year="2022">
+<li class="pub-item" data-year="2022" data-type="journal">
 <span class="pub-num">J18.</span>
 <span class="pub-title">An ML-based classification scheme for analyzing the social network reviews of Yemeni people</span>
 <span class="badge">IF 0.967</span>
 <div class="pub-authors">E. Al-Buraihy, W. Dan, <span class="me">Rafiullah Khan</span>, M. Ullah</div>
 <div class="pub-journal">International Arab Journal of Information Technology</div>
-<div class="pub-meta">2022</div>
+<div class="pub-meta">2022 · 16(6)</div>
 </li>
 
-<li class="pub-item" data-year="2022">
+<li class="pub-item" data-year="2022" data-type="journal">
 <span class="pub-num">J17.</span>
 <span class="pub-title">Tanz-Indicator: A Novel Framework for Detection of Perso-Arabic-Scripted Urdu Sarcastic Opinions</span>
 <span class="badge">IF 2.146</span>
@@ -343,7 +345,7 @@ footer {
 <div class="pub-meta">2022</div>
 </li>
 
-<li class="pub-item" data-year="2022">
+<li class="pub-item" data-year="2022" data-type="journal">
 <span class="pub-num">J16.</span>
 <span class="pub-title">Profile Aware ObScure Logging (PaOSLo): A Web Search Privacy-Preserving Protocol to Mitigate Digital Traces</span>
 <span class="badge">IF 1.791</span>
@@ -352,16 +354,16 @@ footer {
 <div class="pub-meta">2022</div>
 </li>
 
-<li class="pub-item" data-year="2022">
+<li class="pub-item" data-year="2022" data-type="journal">
 <span class="pub-num">J15.</span>
 <span class="pub-title">SEAL: Semantically Enriched Authoring in LaTeX—A Model for Scientific Discourse</span>
 <span class="badge">IF 4.06</span>
 <div class="pub-authors">I. Ihsan, M. Ullah, <span class="me">Rafiullah Khan</span>, M. I. Uddin, A. Alharbi, W. Alosaimi</div>
 <div class="pub-journal">IEEE Access</div>
-<div class="pub-meta">2022</div>
+<div class="pub-meta">2022 · 10, 13525–13535</div>
 </li>
 
-<li class="pub-item" data-year="2021">
+<li class="pub-item" data-year="2021" data-type="journal">
 <span class="pub-num">J14.</span>
 <span class="pub-title">IDBR: IoT Enabled Depth Base Routing Method for Underwater Wireless Sensor Network</span>
 <span class="badge">IF 3.576</span>
@@ -370,16 +372,16 @@ footer {
 <div class="pub-meta">2021</div>
 </li>
 
-<li class="pub-item" data-year="2021">
+<li class="pub-item" data-year="2021" data-type="journal">
 <span class="pub-num">J13.</span>
 <span class="pub-title">Remote Diagnosis and Triaging Model for Skin Cancer Using EfficientNet and Extreme Gradient Boosting</span>
 <span class="badge">IF 2.462</span>
 <div class="pub-authors">I. U. Khan, N. Aslam, T. Anwar, S. S. Aljameel, M. Ullah, <span class="me">Rafiullah Khan</span>, A. Rehman, N. Akhtar</div>
 <div class="pub-journal">Complexity</div>
-<div class="pub-meta">2021</div>
+<div class="pub-meta">2021 · 2021</div>
 </li>
 
-<li class="pub-item" data-year="2021">
+<li class="pub-item" data-year="2021" data-type="journal">
 <span class="pub-num">J12.</span>
 <span class="pub-title">Multi-Group ObScure Logging (MG-OSLo): A Privacy-Preserving Protocol for Private Web Search</span>
 <span class="badge">IF 4.06</span>
@@ -388,7 +390,7 @@ footer {
 <div class="pub-meta">2021</div>
 </li>
 
-<li class="pub-item" data-year="2021">
+<li class="pub-item" data-year="2021" data-type="journal">
 <span class="pub-num">J11.</span>
 <span class="pub-title">Acute Myeloid Leukemia (AML) Detection Using AlexNet Model</span>
 <span class="badge">IF 2.462</span>
@@ -397,45 +399,45 @@ footer {
 <div class="pub-meta">2021</div>
 </li>
 
-<li class="pub-item" data-year="2021">
+<li class="pub-item" data-year="2021" data-type="journal">
 <span class="pub-num">J10.</span>
 <span class="pub-title">EEWMP: An IoT-Based Energy-Efficient Water Management Platform for Smart Irrigation</span>
 
-<span class="badge">IF 0.936</span><div class="pub-authors">R. Ullah, A. W. Abbas, M. Ullah, <span class="me">Rafiullah Khan</span>, I. U. Khan, N. Aslam, S. S. Aljameel</div>
+<span class="badge">IF 0.963</span><div class="pub-authors">R. Ullah, A. W. Abbas, M. Ullah, <span class="me">Rafiullah Khan</span>, I. U. Khan, N. Aslam, S. S. Aljameel</div>
 <div class="pub-journal">Scientific Programming</div>
 <div class="pub-meta">2021</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2021">
 <span class="pub-num">J9.</span>
-<span class="pub-title">NN-QuPiD Attack</span>
+<span class="pub-title">NN-QuPiD Attack: Neural Network-Based Privacy Quantification Model for Private Information Retrieval Protocols</span>
 <span class="badge">IF 2.462</span>
-<div class="pub-authors"><span class="me">Rafiullah Khan</span>, M. Ullah et al.</div>
+<div class="pub-authors"><span class="me">Rafiullah Khan</span>, M. Ullah, A. Khan, M. I. Uddin, M. Al-Yahya</div>
 <div class="pub-journal">Complexity</div>
-<div class="pub-meta">2021</div>
+<div class="pub-meta">2021 · 2021</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2020">
 <span class="pub-num">J8.</span>
-<span class="pub-title">USAD: Slang and Abusive Text Detection</span>
+<span class="pub-title">USAD: An Intelligent System for Slang and Abusive Text Detection in PERSO-Arabic-Scripted Urdu</span>
 <span class="badge">IF 2.462</span>
-<div class="pub-authors">N. U. Haq, M. Ullah, <span class="me">Rafiullah Khan</span> et al.</div>
+<div class="pub-authors">N. U. Haq, M. Ullah, <span class="me">Rafiullah Khan</span>, A. Ahmad, A. Almogren, B. Hayat, B. Shafi</div>
 <div class="pub-journal">Complexity</div>
 <div class="pub-meta">2020</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2020">
 <span class="pub-num">J7.</span>
-<span class="pub-title">SiFSO: Fish Swarm Optimization-Based Technique</span>
+<span class="pub-title">SiFSO: Fish Swarm Optimization-Based Technique for Efficient Community Detection in Complex Networks</span>
 <span class="badge">IF 2.462</span>
-<div class="pub-authors">Y. Ahmad, M. Ullah, <span class="me">Rafiullah Khan</span> et al.</div>
+<div class="pub-authors">Y. Ahmad, M. Ullah, <span class="me">Rafiullah Khan</span>, B. Shafi, A. Khan, M. Zareei, E. M. Mohamed</div>
 <div class="pub-journal">Complexity</div>
 <div class="pub-meta">2020</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2020">
 <span class="pub-num">J6.</span>
-<span class="pub-title">QuPiD Attack: Machine Learning-Based Privacy Quantification</span>
+<span class="pub-title">QuPiD Attack: Machine Learning-Based Privacy Quantification Mechanism for PIR Protocols in Health-Related Web Search</span>
 <span class="badge">IF 0.963</span>
 <div class="pub-authors"><span class="me">Rafiullah Khan</span> et al.</div>
 <div class="pub-journal">Scientific Programming</div>
@@ -444,36 +446,36 @@ footer {
 
 <li class="pub-item" data-type="journal" data-year="2019">
 <span class="pub-num">J5.</span>
-<span class="pub-title">Privacy Exposure Measure</span>
+<span class="pub-title">Privacy Exposure Measure: A Privacy-Preserving Technique for Health-Related Web Search</span>
 <span class="badge">IF 0.659</span>
-<div class="pub-authors"><span class="me">Rafiullah Khan</span> et al.</div>
+<div class="pub-authors"><span class="me">Rafiullah Khan</span>, M. A. Islam, M. Ullah, M. Aleem, M. A. Iqbal</div>
 <div class="pub-journal">Journal of Medical Imaging and Health Informatics</div>
-<div class="pub-meta">2019</div>
+<div class="pub-meta">2019 · 9(6), 1196–1204</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2019">
 <span class="pub-num">J4.</span>
-<span class="pub-title">ObSecure Logging (OSLo)</span>
+<span class="pub-title">ObSecure Logging (OSLo): A Framework to Protect and Evaluate the Web Search Privacy in Health Care Domain</span>
 <span class="badge">IF 0.659</span>
-<div class="pub-authors">M. Ullah, <span class="me">Rafiullah Khan</span> et al.</div>
+<div class="pub-authors">M. Ullah, M. A. Islam, <span class="me">Rafiullah Khan</span>, M. Aleem, M. A. Iqbal</div>
 <div class="pub-journal">Journal of Medical Imaging and Health Informatics</div>
-<div class="pub-meta">2019</div>
+<div class="pub-meta">2019 · 9(6), 1181–1190</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2018">
 <span class="pub-num">J3.</span>
-<span class="pub-title">Minimization of Information Asymmetry in Wireless Mesh Networks</span>
+<span class="pub-title">Minimization of Information Asymmetry Interference using Partially Overlapping Channel Allocation in Wireless Mesh Networks</span>
 <div class="pub-authors">S. Shah et al.</div>
 <div class="pub-journal">International Journal of Advanced Computer Science and Applications</div>
-<div class="pub-meta">2018</div>
+<div class="pub-meta">2018 · 9(8), 626–634</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2015">
 <span class="pub-num">J2.</span>
-<span class="pub-title">Roman Urdu Opinion Mining System</span>
-<div class="pub-authors">M. Daud, <span class="me">Rafiullah Khan</span></div>
+<span class="pub-title">Roman Urdu opinion mining system (RUOMiS)</span>
+<div class="pub-authors">M. Daud, <span class="me">Rafiullah Khan</span>, A. Daud</div>
 <div class="pub-journal">CSEIJ</div>
-<div class="pub-meta">2015</div>
+<div class="pub-meta">2015 · 4(5/6), 1–9</div>
 </li>
 
 <li class="pub-item" data-type="journal" data-year="2013">
@@ -481,7 +483,7 @@ footer {
 <span class="pub-title">Conceptual Framework of Redundant Link Aggregation</span>
 <div class="pub-authors"><span class="me">Rafiullah Khan</span>, S. Ali</div>
 <div class="pub-journal">CSEIJ</div>
-<div class="pub-meta">2013</div>
+<div class="pub-meta">2013 · 3(5), 23–31</div>
 </li>
 
 </ul>
@@ -489,68 +491,42 @@ footer {
 <!-- ================= CONFERENCE PUBLICATIONS ================= -->
 <h2 class="section-title">Conference Publications</h2>
 <ul class="pub-list">
-<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C12.</span> IoT Based Indoor Monitoring Framework, ICTAPP 2023</li>
-<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C11.</span> Educational Data Mining, ICTAPP 2023</li>
-<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C10.</span> Medical Image Segmentation Review, ICTAPP 2023</li>
-<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C9.</span> Software Cost Estimation, ICTAPP 2023</li>
-<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C8.</span> Speech Emotion Recognition, ICTAPP 2023</li>
-<li class="pub-item" data-type="conference" data-year="2017"><span class="pub-num">C7.</span> Quantification of PIR Protocols Privacy, IEEE CCODE 2017</li>
-<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C6.</span> Revealing PIR Protocols, IEEE INTECH 2016</li>
-<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C5.</span> Poshida Protocol, IEEE INTECH 2016</li>
-<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C4.</span> Poshida II Protocol, IEEE FIT 2016</li>
-<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C3.</span> De-Anonymizing Web Users, C-BICS 2016</li>
-<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C2.</span> MANET Protocol Evaluation, 2016</li>
-<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C1.</span> Node Density Impact on MANET Protocols, 2016</li>
+<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C12.</span> <span class="pub-title">IoT Based Indoor Monitoring Framework to Reduce the Effects of Passive Smoking</span><div class="pub-authors">H. Ullah, J. I. Bangash, J. U. Rahman, <span class="me">Rafiullah Khan</span>, A. W. Khan, R. U. Din</div><div class="pub-journal">International Conference on Computing Technologies, Tools and Applications (ICTAPP-23)</div><div class="pub-meta">2023</div></li>
+<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C11.</span> <span class="pub-title">Educational Data Mining: A Comparative Study to Predict Student Academic Performance Using Deep Neural Network and Other Machine Learning Techniques</span><div class="pub-authors">S. A. Ullah, M. Ullah, <span class="me">Rafiullah Khan</span>, K. Ullah, Y. Ahmad, A. U. Rehman</div><div class="pub-journal">ICTAPP-23</div><div class="pub-meta">2023</div></li>
+<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C10.</span> <span class="pub-title">Unveiling the Power of Deep Learning: A Trailblazing Review on Different Techniques used for Medical Image Segmentation Analysis</span><div class="pub-authors">S. A. Ullah, A. W. Abbas, M. Ullah, <span class="me">Rafiullah Khan</span>, A. U. Rehman</div><div class="pub-journal">ICTAPP-23</div><div class="pub-meta">2023</div></li>
+<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C9.</span> <span class="pub-title">Software Cost Estimation: A Comparative Study of COCOMO-II, Halstead and IVR Models</span><div class="pub-authors">I. Ali, S. Nawaz, M. Ullah, <span class="me">Rafiullah Khan</span>, M. Tariq, I. U. Din, A. Khan, G. R. Khalil, M. Khan</div><div class="pub-journal">ICTAPP-23</div><div class="pub-meta">2023</div></li>
+<li class="pub-item" data-type="conference" data-year="2023"><span class="pub-num">C8.</span> <span class="pub-title">Speech Emotion Recognition using Diffusion Map-Based Machine Learning with Classification Technique</span><div class="pub-authors">M. Siddique, <span class="me">Rafiullah Khan</span>, M. Ullah, M. I. Tamimy, M. Haris</div><div class="pub-journal">ICTAPP-23</div><div class="pub-meta">2023</div></li>
+<li class="pub-item" data-type="conference" data-year="2017"><span class="pub-num">C7.</span> <span class="pub-title">Quantification of PIR protocols privacy</span><div class="pub-authors"><span class="me">Rafiullah Khan</span>, M. A. Islam</div><div class="pub-journal">IEEE International Conference on Communication, Computing and Digital Systems (CCODE)</div><div class="pub-meta">2017 · pp. 90–95</div></li>
+<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C6.</span> <span class="pub-title">Revealing PIR protocols protected users</span><div class="pub-authors"><span class="me">Rafiullah Khan</span>, M. Ullah, M. A. Islam</div><div class="pub-journal">IEEE Sixth International Conference on Innovative Computing Technology (INTECH)</div><div class="pub-meta">2016 · pp. 535–541</div></li>
+<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C5.</span> <span class="pub-title">Poshida, a protocol for private information retrieval</span><div class="pub-authors">M. Ullah, <span class="me">Rafiullah Khan</span>, M. A. Islam</div><div class="pub-journal">IEEE INTECH</div><div class="pub-meta">2016 · pp. 464–470</div></li>
+<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C4.</span> <span class="pub-title">Poshida II, a Multi-Group Distributed Peer to Peer Protocol for Private Web Search</span><div class="pub-authors">M. Ullah, <span class="me">Rafiullah Khan</span>, M. A. Islam</div><div class="pub-journal">IEEE International Conference on Frontiers of Information Technology (FIT)</div><div class="pub-meta">2016 · pp. 75–80</div></li>
+<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C3.</span> <span class="pub-title">De-Anonymizing User of Web and Social Network</span><div class="pub-authors"><span class="me">Rafiullah Khan</span></div><div class="pub-journal">4th International Conference on Biological and Computer Sciences (C-BICS)</div><div class="pub-meta">2016</div></li>
+<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C2.</span> <span class="pub-title">The Performance Evaluation of MANET Protocol under varying Pause time and Simulation Area</span><div class="pub-authors">S. Khan, M. Ullah, <span class="me">Rafiullah Khan</span></div><div class="pub-journal">2nd International Conference on Emerging Trends in Engineering, Management and Sciences</div><div class="pub-meta">2016</div></li>
+<li class="pub-item" data-type="conference" data-year="2016"><span class="pub-num">C1.</span> <span class="pub-title">Impact Assessment of Node Density over FSR and DSR</span><div class="pub-authors">J. Naz, <span class="me">Rafiullah Khan</span>, M. Ullah</div><div class="pub-journal">2nd International Conference on Emerging Trends in Engineering, Management and Sciences</div><div class="pub-meta">2016</div></li>
 </ul>
 
 <!-- ================= BOOK CHAPTERS ================= -->
 <h2 class="section-title">Book Chapters</h2>
 <ul class="pub-list">
-<li class="pub-item" data-type="chapter" data-year="2023"><span class="pub-num">BC4.</span> SDSCCM: Secure Distributed System Communication, IGI Global, 2023</li>
-<li class="pub-item" data-type="chapter" data-year="2023"><span class="pub-num">BC3.</span> Web Search Privacy Evaluation Metrics, IGI Global, 2023</li>
-<li class="pub-item" data-type="chapter" data-year="2023"><span class="pub-num">BC2.</span> Survey on Privacy-Aware Web Search, IGI Global, 2023</li>
-<li class="pub-item" data-type="chapter" data-year="2020"><span class="pub-num">BC1.</span> Android-Based Smartphone Applications, IGI Global, 2020</li>
+<li class="pub-item" data-type="chapter" data-year="2023"><span class="pub-num">BC4.</span> <span class="pub-title">SDSCCM: Secure Distributed System Communication for Cloud-Based Manufacturing</span><div class="pub-authors">D. Javeed, T. Gao, M. S. Saeed, <span class="me">Rafiullah Khan</span>, Z. Jamil</div><div class="pub-journal">Protecting User Privacy in Web Search Utilization, IGI Global</div><div class="pub-meta">2023 · pp. 200–214</div></li>
+<li class="pub-item" data-type="chapter" data-year="2023"><span class="pub-num">BC3.</span> <span class="pub-title">Web Search Privacy Evaluation Metrics</span><div class="pub-authors"><span class="me">Rafiullah Khan</span>, M. Ullah, B. Shafi</div><div class="pub-journal">Protecting User Privacy in Web Search Utilization, IGI Global</div><div class="pub-meta">2023 · pp. 46–62</div></li>
+<li class="pub-item" data-type="chapter" data-year="2023"><span class="pub-num">BC2.</span> <span class="pub-title">A Survey on Performance Evaluation Mechanisms for Privacy-Aware Web Search Schemes</span><div class="pub-authors"><span class="me">Rafiullah Khan</span> et al.</div><div class="pub-journal">Protecting User Privacy in Web Search Utilization, IGI Global</div><div class="pub-meta">2023 · pp. 26–45</div></li>
+<li class="pub-item" data-type="chapter" data-year="2020"><span class="pub-num">BC1.</span> <span class="pub-title">Knocking at Alternate Doors: Survey of Android-Based Smartphone Applications for Alternate Medicines</span><div class="pub-authors"><span class="me">Rafiullah Khan</span> et al.</div><div class="pub-journal">Mobile Devices and Smart Gadgets in Medical Sciences, IGI Global</div><div class="pub-meta">2020 · pp. 22–38</div></li>
 </ul>
 
 <!-- ================= BOOKS ================= -->
 <h2 class="section-title">Books</h2>
 <ul class="pub-list">
-<li class="pub-item" data-type="book" data-year="2023"><span class="pub-num">B1.</span> Protecting User Privacy in Web Search Utilization, IGI Global, 2023</li>
+<li class="pub-item" data-type="book" data-year="2023"><span class="pub-num">B1.</span> <span class="pub-title">Protecting User Privacy in Web Search Utilization</span><div class="pub-authors"><span class="me">Rafiullah Khan</span> (editor)</div><div class="pub-journal">IGI Global, Hershey, PA</div><div class="pub-meta">2023 · <a href="https://doi.org/10.4018/978-1-6684-6914-9">DOI: 10.4018/978-1-6684-6914-9</a></div></li>
 </ul>
-
+<h2 class="section-title">Patents and Intellectual Property</h2><ul class="pub-list"><li class="patent"><b>P2. Adaptive System And Method For Roman Urdu Text Normalization, Controlled Lexicon Adaptation, Spam-Resilient Feature-Level Sentiment Analysis, And Trust-Weighted Review Processing</b><p>Submitted at IPO Pakistan</p></li><li class="patent"><b>P1. Distributed System and Method for Expert-Weighted Social Media Influence Analytics Using Hybrid Multi-Criteria Decision Processing</b><p>Submitted at IPO Pakistan</p></li></ul>
 </div>
-
 <footer>
 © 2026 Dr. Rafiullah Khan | World-Class Academic Publications Page
 </footer>
 
 <script>
-const searchBox = document.getElementById("searchBox");
-const typeFilter = document.getElementById("typeFilter");
-const yearFilter = document.getElementById("yearFilter");
-const items = document.querySelectorAll(".pub-item");
-
-function filterPublications() {
-  const search = searchBox.value.toLowerCase();
-  const type = typeFilter.value;
-  const year = yearFilter.value;
-
-  items.forEach(item => {
-    const text = item.innerText.toLowerCase();
-    const itemType = item.dataset.type;
-    const itemYear = item.dataset.year;
-
-    const matchSearch = text.includes(search);
-    const matchType = !type || itemType === type;
-    const matchYear = !year || itemYear === year;
-
-    item.style.display = (matchSearch && matchType && matchYear) ? "block" : "none";
-  });
-}
-
-searchBox.addEventListener("input", filterPublications);
-typeFilter.addEventListener("change", filterPublications);
-yearFilter.addEventListener("change", filterPublications);
+const q=document.getElementById('searchBox'),t=document.getElementById('typeFilter'),y=document.getElementById('yearFilter'),sort=document.getElementById('sortFilter'),items=[...document.querySelectorAll('.pub-item')];const impact=p=>Number(p.querySelector('.badge')?.textContent.replace('IF ','')||0);const lists=[...document.querySelectorAll('.pub-list')].filter(l=>l.querySelector('.pub-item'));function filter(){let n=0;items.forEach(p=>{p.hidden=!(p.textContent.toLowerCase().includes(q.value.trim().toLowerCase())&&(!t.value||p.dataset.type===t.value)&&(!y.value||p.dataset.year===y.value));if(!p.hidden)n++});lists.forEach(l=>{const rows=[...l.querySelectorAll('.pub-item')];rows.sort((a,b)=>sort.value==='if'?impact(b)-impact(a):sort.value==='old'?a.dataset.year-b.dataset.year:b.dataset.year-a.dataset.year);rows.forEach(p=>l.append(p));l.hidden=rows.every(p=>p.hidden);l.previousElementSibling.hidden=l.hidden});document.getElementById('results').textContent='Showing '+n+' of '+items.length+' publications';}q.addEventListener('input',filter);[t,y,sort].forEach(e=>e.addEventListener('change',filter));document.getElementById('reset').onclick=()=>{q.value=t.value=y.value='';sort.value='new';filter()};const years=[...new Set(items.map(p=>p.dataset.year))].sort();const chart=document.getElementById('chart');years.forEach(year=>{const n=items.filter(p=>p.dataset.year===year).length;const row=document.createElement('div');row.className='chart-row';const label=document.createElement('span');label.textContent=year;const bar=document.createElement('div');bar.className='chart-bar';bar.style.width=(n/Math.max(...years.map(y=>items.filter(p=>p.dataset.year===y).length))*100)+'%';const count=document.createElement('span');count.textContent=n;row.append(label,bar,count);chart.append(row)});items.forEach(p=>{const b=document.createElement('button');b.type='button';b.textContent='Copy citation';b.style.marginTop='8px';b.onclick=async()=>{try{await navigator.clipboard.writeText([...p.querySelectorAll('.pub-authors,.pub-title,.pub-journal,.pub-meta')].map(e=>e.textContent.trim()).join('. '));b.textContent='Copied'}catch{b.textContent='Copy unavailable'}};p.append(b)});filter();
 </script>
 
 </body>
